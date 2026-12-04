@@ -1,0 +1,10 @@
+From: Example Team <team@example.com>
+To: Reader <reader@example.net>
+Reply-To: team@example.com
+Return-Path: <bounce@example.com>
+Subject: Meeting notes
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Meeting notes are at https://example.com/notes.

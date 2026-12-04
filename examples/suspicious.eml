@@ -1,0 +1,22 @@
+From: "team@example.com" <sender@example.org>
+To: Reader <reader@example.net>
+Reply-To: help@example.net
+Return-Path: <bounce@example.com>
+Subject: Urgent: verify your account
+Authentication-Results: mx.example.net; spf=fail; dkim=fail; dmarc=fail
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="example-boundary"
+
+--example-boundary
+Content-Type: text/html; charset=utf-8
+
+<p>Enter your password immediately.</p>
+<a href="https://192.0.2.10/login">https://example.com/login</a>
+<a href="https://xn--bcher-kva.example.net/">Open account</a>
+--example-boundary
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename="invoice.pdf.exe"
+Content-Transfer-Encoding: base64
+
+aGVsbG8K
+--example-boundary--
