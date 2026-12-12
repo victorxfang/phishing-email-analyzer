@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phishing-email-analyzer"
+version = "0.2.0"
+description = "Offline phishing triage for .eml files: header and link checks, risk score, defanged IOCs."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Victor Fang" }]
+keywords = ["phishing", "email", "security", "ioc", "triage"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Environment :: Console",
+]
+
+[project.scripts]
+phishing-analyzer = "analyzer:main"
+
+[project.urls]
+Repository = "https://github.com/victorxfang/phishing-email-analyzer"
+
+[tool.setuptools]
+py-modules = ["analyzer"]

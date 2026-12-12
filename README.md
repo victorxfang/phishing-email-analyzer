@@ -1,8 +1,22 @@
 # Phishing Email Analyzer
 
-Triage a local `.eml` file with Python 3.12 and the standard library. The report shows why the message scored as it did and provides defanged addresses and URLs plus attachment SHA-256 hashes for investigation.
+[![CI](https://github.com/victorxfang/phishing-email-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/victorxfang/phishing-email-analyzer/actions/workflows/ci.yml)
+![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
+![No dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
+[![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
-## Run
+Triage a local `.eml` file with Python 3.11+ and only the standard library. The report shows why the message scored as it did and provides defanged addresses and URLs plus attachment SHA-256 hashes for investigation.
+
+## Install
+
+```powershell
+python -m pip install git+https://github.com/victorxfang/phishing-email-analyzer
+phishing-analyzer message.eml --format markdown
+```
+
+CI runs the test suite on Ubuntu and Windows with Python 3.11, 3.12 and 3.13, then installs the package and runs the `phishing-analyzer` command.
+
+## Run from a clone
 
 Run these PowerShell commands from the repository root with Python 3.12 on PATH.
 

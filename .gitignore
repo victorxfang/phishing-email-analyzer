@@ -2,3 +2,6 @@ __pycache__/
 *.py[cod]
 report.md
 report.json
+build/
+*.egg-info/
+.venv/
